@@ -758,7 +758,7 @@
     app.innerHTML = html;
     const night = path === '/xiu' || path.indexOf('/star') === 0;
     document.documentElement.classList.toggle('theme-night', night);
-    document.querySelector('meta[name="theme-color"]').content = night ? '#0a0d16' : '#f2ece0';
+    document.querySelector('meta[name="theme-color"]').content = night ? '#0a0d16' : '#ffffff';
     if (night) {
       const active = path === '/xiu' && q.get('d') ? (profile({ d: q.get('d'), t: '-1', g: 'f' }) || {}).xiu : null;
       sky.innerHTML = ART.starMap(active ? active.index : null, path !== '/xiu');

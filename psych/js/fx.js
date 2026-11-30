@@ -131,12 +131,8 @@
     c.width = W; c.height = H;
     const ctx = c.getContext('2d');
 
-    const bg = ctx.createLinearGradient(0, 0, W, H);
-    bg.addColorStop(0, '#fffdf8'); bg.addColorStop(1, '#f2e9d8');
-    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
-    const glow = ctx.createRadialGradient(220, 160, 0, 220, 160, 700);
-    glow.addColorStop(0, 'rgba(239,217,176,.7)'); glow.addColorStop(1, 'rgba(239,217,176,0)');
-    ctx.fillStyle = glow; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, W, H);
 
     ctx.strokeStyle = 'rgba(176,138,77,.6)'; ctx.lineWidth = 2;
     ctx.strokeRect(48, 48, W - 96, H - 96);
