@@ -373,7 +373,7 @@ form .btn[type="submit"] { width: 100%; }
 .matrix td a { display: block; padding: 7px 0; text-align: center; text-decoration: none; font-family: var(--serif); color: var(--ink); background: rgba(210, 122, 92, calc(var(--a) * .55)); transition: outline-color .2s; outline: 1px solid transparent; }
 @media (hover: hover) { .matrix td a:hover { outline-color: var(--gold); } }
 
-/* 名词解释 */
+/* 缘分释义 */
 .terms { margin-top: 28px; padding: 18px 20px 6px; background: color-mix(in srgb, var(--ink) 4%, transparent); border-left: 2px solid var(--gold); }
 .terms summary { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 13px; letter-spacing: .3em; color: var(--gold); cursor: pointer; list-style: none; }
 .terms summary::-webkit-details-marker { display: none; }

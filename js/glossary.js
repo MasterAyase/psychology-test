@@ -1,4 +1,4 @@
-// 名词解释：只收录测算结果中出现的专有名词，用通俗、正向的语言说明。解释文字为本站原创。
+// 缘分释义：只收录测算结果中出现的专有名词，用通俗、正向的语言说明。解释文字为本站原创。
 (function () {
   const G = {
     日主: '日柱的天干，代表"你自己"。命盘里的其他字都以它为参照来解读。',
@@ -58,7 +58,7 @@
       .map((k) => `<dt>${LABEL[k] || k}</dt><dd>${typeof G[k] === 'function' ? G[k](ctx) : G[k]}</dd>`).join('');
     // 手机上默认收起，避免报告过长
     const open = !window.matchMedia || window.matchMedia('(min-width: 721px)').matches ? ' open' : '';
-    return rows ? `<details class="terms"${open}><summary>名词解释</summary><dl>${rows}</dl></details>` : '';
+    return rows ? `<details class="terms"${open}><summary>缘分释义</summary><dl>${rows}</dl></details>` : '';
   }
 
   window.GLOSSARY = { terms: G, render };
